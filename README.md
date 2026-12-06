@@ -1,4 +1,4 @@
-## Hi, I’m Sai Sumanth Gandam 👋
+I’m Sai Sumanth Gandam 👋
 
 I’m a Software Engineer II at American Express, where I build Java and Spring Boot services that help determine which offers customers are eligible for and what content they see. My work spans REST APIs, event-driven systems, and production reliability. I’ve helped prepare services for high-traffic offer launches by analyzing API throughput, latency, and capacity.
 
