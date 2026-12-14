@@ -15,7 +15,7 @@ At Charter Communications, I led a feature team delivering self-install eligibil
 | [**Inventory Reservation API**](https://github.com/usersai20/inventory-reservation-api) | Transactional stock updates and expiring holds prevent overselling. **Java · Spring Boot** |
 | [**Webhook Delivery Service**](https://github.com/usersai20/webhook-delivery-service) | A durable queue retries failed deliveries with backoff and records each attempt. **Java · Spring Boot** |
 | [**Order Reconciliation Dashboard**](https://github.com/usersai20/order-reconciliation-dashboard) | A dashboard matches orders against payment CSVs. **React · FastAPI** |
-| [**Milepost Car Rental API**](https://github.com/usersai20/car-rental-api) | Date-based availability, booking and cancellation, and a SQLite transaction that prevents overlapping rentals. **Python · FastAPI · SQLite** |
+| [**Incident Runbook Search API**](https://github.com/usersai20/incident-runbook-search-api) | Searches Markdown runbooks, cites the matching section, and declines unsupported questions. Includes a 20-question retrieval evaluation. **Python · FastAPI · pytest** |
 
 ## Technologies
 
